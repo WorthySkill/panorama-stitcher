@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+data/
+*.zip
+features.npy
+output/
+camera.npz
+out.mp4
+yunet.onnx
+.DS_Store

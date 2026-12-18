@@ -1,0 +1,23 @@
+{
+  "photos": 6,
+  "input_order": [
+    "river4",
+    "river6",
+    "river5",
+    "river1",
+    "river3",
+    "river2"
+  ],
+  "recovered_order": [
+    "river1",
+    "river2",
+    "river3",
+    "river4",
+    "river5",
+    "river6"
+  ],
+  "order_correct": true,
+  "ransac_inliers": "2673/3070",
+  "ransac_inlier_pct": 87.1,
+  "panorama_px": "3037x639"
+}
